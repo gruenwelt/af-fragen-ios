@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Scheme LastUpgradeVersion="1500" version="1.7">
+   <BuildAction parallelizeBuildables="YES" buildImplicitDependencies="YES">
+      <BuildActionEntries>
+         <BuildActionEntry buildForTesting="YES" buildForRunning="YES" buildForProfiling="YES" buildForArchiving="YES" buildForAnalyzing="YES">
+            <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="7D1043473D55BFA90E8530D3" BuildableName="Funkfragen.app" BlueprintName="Funkfragen" ReferencedContainer="container:funkfragen.xcodeproj"/>
+         </BuildActionEntry>
+      </BuildActionEntries>
+   </BuildAction>
+   <TestAction buildConfiguration="Debug" shouldUseLaunchSchemeArgsEnv="YES" savedToolIdentifier="" useCustomWorkingDirectory="NO" documentCreationDate = "2025-01-01" enabledCategoriesShouldBeBuilt="YES">
+      <Testables>
+      </Testables>
+   </TestAction>
+   <LaunchAction buildConfiguration="Debug" selectedDebuggerIdentifier="Xcode.Debugger" selectedLauncherIdentifier="Xcode.Launcher" allowLocationSimulation="YES" stopsParentsWithTheLaunchOfTheChildProcess="NO" enableASan="NO" enableThreadSanitizer="NO">
+      <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="7D1043473D55BFA90E8530D3" BuildableName="Funkfragen.app" BlueprintName="Funkfragen" ReferencedContainer="container:funkfragen.xcodeproj"/>
+      <RemoteRunnable debuggable="YES">
+      </RemoteRunnable>
+   </LaunchAction>
+   <ProfileAction buildConfiguration="Release" shouldUseLaunchSchemeArgsEnv="YES" savedToolIdentifier="" useCustomWorkingDirectory="NO">
+      <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="7D1043473D55BFA90E8530D3" BuildableName="Funkfragen.app" BlueprintName="Funkfragen" ReferencedContainer="container:funkfragen.xcodeproj"/>
+   </ProfileAction>
+   <AnalyzeAction buildConfiguration="Debug">
+   </AnalyzeAction>
+   <ArchiveAction buildConfiguration="Release" revealArchiveInOrganizer="YES">
+   </ArchiveAction>
+</Scheme>

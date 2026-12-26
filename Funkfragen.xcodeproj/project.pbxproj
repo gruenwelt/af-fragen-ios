@@ -1,0 +1,329 @@
+{
+archiveVersion = 1;
+classes = {
+};
+objectVersion = 56;
+objects = {
+
+/* Begin PBXBuildFile section */
+		99469581E7E8E2E9D1284035 /* BrowseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AC0DD9D882DE9AED7B2802B /* BrowseView.swift */; };
+		1EC38B02225C3961F7F9DBE5 /* Catalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5522785345377C6C0E5618C /* Catalog.swift */; };
+		C981B7D7C49539450207B9EA /* ExamTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9DF8371C9C16087D5E24219 /* ExamTab.swift */; };
+		2BA937EC1E07F41E301C3FD7 /* FunkfragenApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9627C650AF38F3C0EB9017E /* FunkfragenApp.swift */; };
+		CD11A7F408884EA844EE1675 /* InfoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB6BCB99F27CEF9E49D123EF /* InfoView.swift */; };
+		83CDC0DB54E0CFC0096C3DDD /* Localization.swift in Sources */ = {isa = PBXBuildFile; fileRef = F77C956F60B199DE6859BB55 /* Localization.swift */; };
+		E8BF3829508F0657F229F04A /* PracticeTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9630E14F815412D73129ADDD /* PracticeTab.swift */; };
+		168300C757E773010E63920B /* QuestionCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBBD04B0140B85B8F102D87C /* QuestionCard.swift */; };
+		82AB1E21295EC943ED029EA8 /* StudyAudio.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0159EBF7709BC63F6033E8D6 /* StudyAudio.swift */; };
+		960BFDCD3C1BB63BC1EDE9C3 /* fragenkatalog3b.json in Resources */ = {isa = PBXBuildFile; fileRef = 744698B3E2DD20C029A1DEFF /* fragenkatalog3b.json */; };
+		58C8C0E4966532538F0BD05D /* messages.json in Resources */ = {isa = PBXBuildFile; fileRef = CCBC2DE0FDC4DDE3F6A4166C /* messages.json */; };
+		E390617260E41C7E3AAC65E2 /* questions-ar.json in Resources */ = {isa = PBXBuildFile; fileRef = 218ED284097D58F375AC133F /* questions-ar.json */; };
+		EF2C6D4CE060E8A9EF43B466 /* questions-en.json in Resources */ = {isa = PBXBuildFile; fileRef = 7612113F59095F9E714314B4 /* questions-en.json */; };
+		7212841D15276B5F4E974BD9 /* questions-es.json in Resources */ = {isa = PBXBuildFile; fileRef = 0DDDDC3434C87F4DBBC1805F /* questions-es.json */; };
+		0FED02DF217875CFDC089808 /* questions-fr.json in Resources */ = {isa = PBXBuildFile; fileRef = ADC2D239C52735635ACC8368 /* questions-fr.json */; };
+		12C619B2D224DD81936BB42C /* questions-it.json in Resources */ = {isa = PBXBuildFile; fileRef = A4AE14FEBA7ABC8A1C98CBA0 /* questions-it.json */; };
+		276D811A0F8BD2AE87560B55 /* questions-pl.json in Resources */ = {isa = PBXBuildFile; fileRef = DC54AAEF4EF3621EA06E6969 /* questions-pl.json */; };
+		FE6EFC3E94EE1B672B47969D /* questions-ro.json in Resources */ = {isa = PBXBuildFile; fileRef = EDA83FCD641CCE0313E576E3 /* questions-ro.json */; };
+		A33C010737033CCE68FEE8CC /* questions-ru.json in Resources */ = {isa = PBXBuildFile; fileRef = B03831BE2C6DB885B92E7C6D /* questions-ru.json */; };
+		C2646DE02EE05C880BDB59A2 /* questions-tr.json in Resources */ = {isa = PBXBuildFile; fileRef = 48712A822BC6DA23B23ABD6B /* questions-tr.json */; };
+		B0B14D784B43127CE4430EC3 /* questions-uk.json in Resources */ = {isa = PBXBuildFile; fileRef = 07C1F2708BF8E483D8270BF8 /* questions-uk.json */; };
+		1A9DEFAD4CD643C773A354EA /* questions-zh.json in Resources */ = {isa = PBXBuildFile; fileRef = 222DE8ADCF6F36884E2094DE /* questions-zh.json */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		EB41A024994510AA34705128 /* Funkfragen.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Funkfragen.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5AC0DD9D882DE9AED7B2802B /* BrowseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrowseView.swift; sourceTree = "<group>"; };
+		E5522785345377C6C0E5618C /* Catalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Catalog.swift; sourceTree = "<group>"; };
+		C9DF8371C9C16087D5E24219 /* ExamTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExamTab.swift; sourceTree = "<group>"; };
+		A9627C650AF38F3C0EB9017E /* FunkfragenApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FunkfragenApp.swift; sourceTree = "<group>"; };
+		FB6BCB99F27CEF9E49D123EF /* InfoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoView.swift; sourceTree = "<group>"; };
+		F77C956F60B199DE6859BB55 /* Localization.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Localization.swift; sourceTree = "<group>"; };
+		9630E14F815412D73129ADDD /* PracticeTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeTab.swift; sourceTree = "<group>"; };
+		EBBD04B0140B85B8F102D87C /* QuestionCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionCard.swift; sourceTree = "<group>"; };
+		0159EBF7709BC63F6033E8D6 /* StudyAudio.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudyAudio.swift; sourceTree = "<group>"; };
+		744698B3E2DD20C029A1DEFF /* fragenkatalog3b.json */ = {isa = PBXFileReference; lastKnownFileType = text.json.file; path = fragenkatalog3b.json; sourceTree = "<group>"; };
+		CCBC2DE0FDC4DDE3F6A4166C /* messages.json */ = {isa = PBXFileReference; lastKnownFileType = text.json.file; path = messages.json; sourceTree = "<group>"; };
+		218ED284097D58F375AC133F /* questions-ar.json */ = {isa = PBXFileReference; lastKnownFileType = text.json.file; path = questions-ar.json; sourceTree = "<group>"; };
+		7612113F59095F9E714314B4 /* questions-en.json */ = {isa = PBXFileReference; lastKnownFileType = text.json.file; path = questions-en.json; sourceTree = "<group>"; };
+		0DDDDC3434C87F4DBBC1805F /* questions-es.json */ = {isa = PBXFileReference; lastKnownFileType = text.json.file; path = questions-es.json; sourceTree = "<group>"; };
+		ADC2D239C52735635ACC8368 /* questions-fr.json */ = {isa = PBXFileReference; lastKnownFileType = text.json.file; path = questions-fr.json; sourceTree = "<group>"; };
+		A4AE14FEBA7ABC8A1C98CBA0 /* questions-it.json */ = {isa = PBXFileReference; lastKnownFileType = text.json.file; path = questions-it.json; sourceTree = "<group>"; };
+		DC54AAEF4EF3621EA06E6969 /* questions-pl.json */ = {isa = PBXFileReference; lastKnownFileType = text.json.file; path = questions-pl.json; sourceTree = "<group>"; };
+		EDA83FCD641CCE0313E576E3 /* questions-ro.json */ = {isa = PBXFileReference; lastKnownFileType = text.json.file; path = questions-ro.json; sourceTree = "<group>"; };
+		B03831BE2C6DB885B92E7C6D /* questions-ru.json */ = {isa = PBXFileReference; lastKnownFileType = text.json.file; path = questions-ru.json; sourceTree = "<group>"; };
+		48712A822BC6DA23B23ABD6B /* questions-tr.json */ = {isa = PBXFileReference; lastKnownFileType = text.json.file; path = questions-tr.json; sourceTree = "<group>"; };
+		07C1F2708BF8E483D8270BF8 /* questions-uk.json */ = {isa = PBXFileReference; lastKnownFileType = text.json.file; path = questions-uk.json; sourceTree = "<group>"; };
+		222DE8ADCF6F36884E2094DE /* questions-zh.json */ = {isa = PBXFileReference; lastKnownFileType = text.json.file; path = questions-zh.json; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		69680EDE0CF9B24DB8DBFE04 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		870B3294C0CBD48AF6BBCC1B = {
+			isa = PBXGroup;
+			children = (
+				8309DD304D804F9D7F6302F5 /* Sources */,
+				50F0FC3AFD5FBC981B5A0DDD /* Resources */,
+				615B463D1028E4E24B674CF7 /* Products */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8309DD304D804F9D7F6302F5 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				5AC0DD9D882DE9AED7B2802B /* BrowseView.swift */,
+				E5522785345377C6C0E5618C /* Catalog.swift */,
+				C9DF8371C9C16087D5E24219 /* ExamTab.swift */,
+				A9627C650AF38F3C0EB9017E /* FunkfragenApp.swift */,
+				FB6BCB99F27CEF9E49D123EF /* InfoView.swift */,
+				F77C956F60B199DE6859BB55 /* Localization.swift */,
+				9630E14F815412D73129ADDD /* PracticeTab.swift */,
+				EBBD04B0140B85B8F102D87C /* QuestionCard.swift */,
+				0159EBF7709BC63F6033E8D6 /* StudyAudio.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		50F0FC3AFD5FBC981B5A0DDD /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				E47ECDDFDE373613DE9FA7D5 /* data */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		E47ECDDFDE373613DE9FA7D5 /* data */ = {
+			isa = PBXGroup;
+			children = (
+				744698B3E2DD20C029A1DEFF /* fragenkatalog3b.json */,
+				CCBC2DE0FDC4DDE3F6A4166C /* messages.json */,
+				218ED284097D58F375AC133F /* questions-ar.json */,
+				7612113F59095F9E714314B4 /* questions-en.json */,
+				0DDDDC3434C87F4DBBC1805F /* questions-es.json */,
+				ADC2D239C52735635ACC8368 /* questions-fr.json */,
+				A4AE14FEBA7ABC8A1C98CBA0 /* questions-it.json */,
+				DC54AAEF4EF3621EA06E6969 /* questions-pl.json */,
+				EDA83FCD641CCE0313E576E3 /* questions-ro.json */,
+				B03831BE2C6DB885B92E7C6D /* questions-ru.json */,
+				48712A822BC6DA23B23ABD6B /* questions-tr.json */,
+				07C1F2708BF8E483D8270BF8 /* questions-uk.json */,
+				222DE8ADCF6F36884E2094DE /* questions-zh.json */,
+			);
+			path = data;
+			sourceTree = "<group>";
+		};
+		615B463D1028E4E24B674CF7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				EB41A024994510AA34705128 /* Funkfragen.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7D1043473D55BFA90E8530D3 /* Funkfragen */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4FE71F2A87991572F562EAA3 /* Build configuration list for PBXNativeTarget "Funkfragen" */;
+			buildPhases = (
+				F612CD2E22E187AC48B5913C /* Sources */,
+				69680EDE0CF9B24DB8DBFE04 /* Frameworks */,
+				86F6FE2DD6E869C1842A14B3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Funkfragen;
+			productName = Funkfragen;
+			productReference = EB41A024994510AA34705128 /* Funkfragen.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		98F54143AB4E86B28C3AFEE0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					7D1043473D55BFA90E8530D3 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 76C62DB0992CFD54C2A01F69 /* Build configuration list for PBXProject "Funkfragen" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 870B3294C0CBD48AF6BBCC1B;
+			productRefGroup = 615B463D1028E4E24B674CF7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7D1043473D55BFA90E8530D3 /* Funkfragen */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		86F6FE2DD6E869C1842A14B3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				960BFDCD3C1BB63BC1EDE9C3 /* fragenkatalog3b.json in Resources */,
+				58C8C0E4966532538F0BD05D /* messages.json in Resources */,
+				E390617260E41C7E3AAC65E2 /* questions-ar.json in Resources */,
+				EF2C6D4CE060E8A9EF43B466 /* questions-en.json in Resources */,
+				7212841D15276B5F4E974BD9 /* questions-es.json in Resources */,
+				0FED02DF217875CFDC089808 /* questions-fr.json in Resources */,
+				12C619B2D224DD81936BB42C /* questions-it.json in Resources */,
+				276D811A0F8BD2AE87560B55 /* questions-pl.json in Resources */,
+				FE6EFC3E94EE1B672B47969D /* questions-ro.json in Resources */,
+				A33C010737033CCE68FEE8CC /* questions-ru.json in Resources */,
+				C2646DE02EE05C880BDB59A2 /* questions-tr.json in Resources */,
+				B0B14D784B43127CE4430EC3 /* questions-uk.json in Resources */,
+				1A9DEFAD4CD643C773A354EA /* questions-zh.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F612CD2E22E187AC48B5913C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				99469581E7E8E2E9D1284035 /* BrowseView.swift in Sources */,
+				1EC38B02225C3961F7F9DBE5 /* Catalog.swift in Sources */,
+				C981B7D7C49539450207B9EA /* ExamTab.swift in Sources */,
+				2BA937EC1E07F41E301C3FD7 /* FunkfragenApp.swift in Sources */,
+				CD11A7F408884EA844EE1675 /* InfoView.swift in Sources */,
+				83CDC0DB54E0CFC0096C3DDD /* Localization.swift in Sources */,
+				E8BF3829508F0657F229F04A /* PracticeTab.swift in Sources */,
+				168300C757E773010E63920B /* QuestionCard.swift in Sources */,
+				82AB1E21295EC943ED029EA8 /* StudyAudio.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A65D794267DA108D49935299 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		12C5CADABEEDC5D8601DE442 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		9295722F90BC0A5248FEB231 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Funkfragen;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = de.gruenwelt.funkfragen;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		A0E71C5BFE40AC366F2262C5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Funkfragen;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = de.gruenwelt.funkfragen;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		76C62DB0992CFD54C2A01F69 /* Build configuration list for PBXProject "Funkfragen" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A65D794267DA108D49935299 /* Debug */,
+				12C5CADABEEDC5D8601DE442 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4FE71F2A87991572F562EAA3 /* Build configuration list for PBXNativeTarget "Funkfragen" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9295722F90BC0A5248FEB231 /* Debug */,
+				A0E71C5BFE40AC366F2262C5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+};
+ rootObject = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+}
